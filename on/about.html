@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>時雨市公式ホームページ　時雨知って？</title>
+    <link rel="icon" href="../img/ai.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="SHIGURE.css">
+</head>
+<body>
+
+<header>
+  <div class="header-container">
+      <img src="../img/ai.png" style="width: 50px; height: auto;">
+    <h1 class="logo">時雨市公式ホームページ☆</h1>
+    <nav>
+      <ul>
+        <li><a href="SHIGURE.html">ホーム</a></li>
+    <li><a href="news.html">お知らせ</a></li>
+    <li><a href="living.html">くらしのガイド</a></li>
+    <li><a href="kankou.html">観光情報</a></li>
+    <li><a href="about.html">時雨市って？</a></li>
+<li><a id="randomTextLink" href="dokodemonai.html">　　　　　</a></li>
+
+<!-- 2. scriptはタグの「後」に置くのが確実！ -->
+<script>
+(function() {
+    // 表示したいテキストを増やすとランダムになります
+    const messages = [
+        "ここだよ　",
+        "　　　　　",
+        "　　　　　",
+        "　　　　　",
+        "　　　　　",
+        "　　　　　",
+        "　　　　　",
+        "　　　　　",
+        "　　　　　",
+        "　　　　　",
+        "　　　　　",
+        "　　　　　",
+        "　　　　　",
+    ];
+
+    const randomMsg = messages[Math.floor(Math.random() * messages.length)];
+
+    // IDが読み込めているか確認してから書き換える
+    const targetLink = document.getElementById("randomTextLink");
+    if(targetLink) {
+        targetLink.innerHTML = randomMsg;
+    }
+})();
+</script>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+    <div class="sukima">
+ <div class="unko">
+        <h2 id="about"> 時雨市って？</h2>
+        <p>本市は、日本国憲法および国内法の適用範囲外に位置する、世界でも類を見ない独自の自治体制を敷く都市です!<br>周囲を高い障壁（または深い霧）に囲まれたこの街では、既存の常識に縛られない「真の自由」と、<br>ここでしか出会えない未知の文化が息づいています。
+<br>市内各所には、物理法則さえも超越した魅力的なスポットが点在しており、訪れる者に日常では味わえない驚きと発見を約束します。</p>
+    </div>
+
+<h2>マスコット・キャラクター</h2>
+    <p>マスコット・キャラクターの今川くんです！</p>
+    <img src="../img/imagawa.png">
+    <h2>アクセス</h2>
+    <p>0と1の駅でたでゃ行で10分</p>
+    <h2>戸籍・住人標</h2>
+    <p>まずはこちら側になってからです。説明はそれからです。</p>
+    <h2>時雨市の歴史！</h2>
+    <p>詳しくはこちら★<a href="history.html">時雨市の歴史</a>
+<h2 id="sityou">時雨市長からの挨拶</h2>
+    <div class="sityou">
+    <p>こんにちは！自由の楽園、時雨市の市長を務めているウンウンエンニウムです！<br>座右の銘は「友は時にはクズなり」です☆<br>
+「法律がないなんて怖そう……」なんて思っていませんか？<br>そんなことはありません！時雨市は、誰もが「なりたい自分」になれる、世界で一番優しい街なんです。<br>
+憲法がないからこそ、私たちは空を飛べるし、ケモノプリンを食べて人間がいかにクソな生物か実感することができる。<br>100％のお酒で魂を洗濯することだってできるんです。<br>
+難しい理屈はいりません。ただ楽しんで、ただ食べて、ただ笑ってください<br>もし何かあっても、法律がないから「犯罪」なんて言葉もありません。最高だと思いませんか？<br>
+さあ、あなたも今日から時雨市の家族です。……あ、出口の鍵はどこかに隠しちゃいましたけど、気にしないでくださいね！あっこれおすすめのウェブサイトです<a href="https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://kagamino-jrep.net/&ved=2ahUKEwi8i863pueTAxV61jQHHUaCF1YQFnoECA4QAQ&usg=AOvVaw1SDyLxWjRsuC-5bOP6f8XQ">https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://kagamino-jrep.net/&ved=2ahUKEwi8i863pueTAxV61jQHHUaCF1YQFnoECA4QAQ&usg=AOvVaw1SDyLxWjRsuC-5bOP6f8XQ</a></p>
+    <a href="https://ja.wikipedia.org/wiki/%E3%82%A6%E3%83%A9%E3%83%B3"><img src="../img/でもん.png" class="unun"></a>
+</div>
+
+    </div>
+    
+    <footer class="site-footer">
+  <div class="footer-content">
+    <ul class="footer-links">
+      <li><a href="privacy.html">プライバシーポリシー</a></li>
+      <li><a href="terms.html">利用規約</a></li>
+      <li><a href="contact.html">お問い合わせ</a></li>
+    </ul>  <p style="color: #000000; font-size: 10px;">このWebサイトは主がお遊びで作ったフィクションであり、実在の人物、団体とは一切関係ありません。</p>
+    <p class="copyright">&copy; 2026 時雨市公式ホームページ</p>
+  </div>
+</footer>
+    </body>
+</html>

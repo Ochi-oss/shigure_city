@@ -1,0 +1,23 @@
+.container {
+  position: relative; /* 子要素の基準点になります */
+  width: 1250px;        /* さっき計算したサイズに合わせて調整 */
+  height: auto;
+}
+
+.container img {
+  width: 100%;         /* 親の幅に合わせる */
+  height: auto;
+  display: block;
+}
+
+.text-overlay {
+  position: absolute;  /* 親要素(container)を基準に浮かせます */
+  top: 50%;            /* 上から50%の位置 */
+  left: 50%;           /* 左から50%の位置 */
+  transform: translate(-50%, -50%); /* 真ん中に持ってくる呪文 */
+  
+  color: white;        /* 文字を白く */
+  text-align: center;
+  width: 100%;
+}
+

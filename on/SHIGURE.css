@@ -1,0 +1,138 @@
+/* 全体の設定 */
+html {
+  scroll-behavior: smooth; /* これだけでスクロールが滑らかになります */
+}
+
+body {
+    background-color: #b2c0d8; 
+    font-family: "DotGothic16", sans-serif;
+    margin: 0;
+  　padding: 0;
+    }
+
+/* ヘッダー全体の設定 */
+header {
+  background-color: #ffffff; 
+  width: 100%;
+　color: #b2c0d3; /* 文字の色 */
+  padding: 20px 0;
+}
+
+/* 中身を横並びにする魔法の言葉「flex」 */
+.header-container {
+  display: flex;
+  justify-content: space-between; /* ロゴとメニューを両端に離す */
+  align-items: center; /* 上下の中心を合わせる */
+  max-width: 1000px; /* 横幅の最大値 */
+  margin: 0 auto; /* 左右中央に寄せる */
+  padding: 0 20px;
+}
+
+/* ロゴのスタイル */
+.logo {
+  font-size: 24px;
+  margin: 0;
+}
+
+/* メニュー（リスト）の設定 */
+nav ul {
+  list-style: none; /* 点（・）を消す */
+  margin: 0;
+  padding: 0;
+  display: flex; /* メニュー項目も横並びにする */
+}
+
+nav li {
+  margin-left: 20px; /* 項目ごとの間隔 */
+}
+    
+nav a {
+  color: #b2c0d3;
+  text-decoration: none; /* 下線を消す */
+}
+
+/* マウスを乗せた時の色を変える */
+nav a:hover {
+  color: #dac0a9;
+}
+
+header h1 {
+  color: #b2c0d3; /* もしくは好きな色 (#ffffff など) */
+}
+
+
+
+.topic-img{
+    width: 320px;
+    heifth: aout;
+}
+
+h1{
+    color: #ffffff;
+}
+    
+    h2 {
+    color: #ffffff;        /* 少し柔らかい黒 */
+    font-size: 24px;    /* 見出しの大きさを調整 */
+    margin-bottom: 10px;
+    /*font-weight: normal; /* これで太字が解除されます */
+}
+
+p {
+    color: #f8f5f7;        /* 本文は少し薄めのグレーにすると見やすい */
+    font-size: 16px;
+    line-height: 1.8;   /* 行の間隔を広くすると読みやすさが劇的に向上します */
+}
+
+.sityou {
+  display: flex;       /* 横並びにする魔法の言葉 */
+  align-items: center; /* 上下の中央で揃える（お好みで） */
+  gap: 20px;          /* 文章と画像の間のスキマ */
+}
+.up{
+    text-align: right;
+    padding-right: 180px;
+}
+.unun{
+    width: 320px;
+    heifth: aout;
+}
+
+.sukima{
+      padding-left: 70px; /* 左側に20pxの余白を作ります */
+      padding-right: 70px;
+    }
+
+.site-footer {
+  background-color: #ffffff; /* 白い枠 */
+  border-top: 1px solid #e0e0e0; /* 上に薄い線を入れると区切りが明確になります */
+  padding: 20px 0;
+  text-align: center;
+  font-size: 14px;
+}
+
+.footer-links {
+  list-style: none; /* 点を消す */
+  padding: 0;
+  margin-bottom: 10px;
+  display: flex; /* 横並びにする */
+  justify-content: center;
+  gap: 20px; /* リンク同士の間隔 */
+}
+
+.footer-links a {
+  color: #333;
+  text-decoration: none; /* 下線を消す */
+}
+
+.footer-links a:hover {
+  text-decoration: underline; /* マウスを置いた時だけ下線を出す */
+}
+
+.copyright {
+  color: #888;
+}
+
+.list{
+    color: #f8f5f7;
+}

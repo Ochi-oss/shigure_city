@@ -1,0 +1,250 @@
+/* 1. body全体に背景色を設定（ヘッダー以外に適用されます） */
+body {
+  background-color: #b2c0d8;
+  font-family: "DotGothic16"; 
+margin: 0;
+}
+
+h1 {
+  color: #ffffff;
+  font-size: 90px;
+  border-style: solid;
+  border-color: #b2c0d8;
+  border-width: 10px;
+  text-align: center;
+  border-radius: 90px;
+  padding: 20px;
+  margin: 30px;
+}
+h2 {
+  font-family: "DotGothic16";
+  color: #ffffff;
+}
+header {
+   background-image: url(../img/sin.jpeg);
+  height: 450px;
+  background-size: cover;
+  padding-top: 150px;
+}
+
+.shop {
+  background-color: #b2c0d8;
+  color: #ffffff;
+  padding: 40px;
+}
+
+.title {
+  font-size: 30px;
+  border-left-style: solid;
+  border-left-width: 10px;
+  padding-left: 15px;
+  margin-bottom: 10px;
+}
+
+.shop h3 {
+  font-size: 30px;
+  padding: 30px;
+}
+
+.shop img {
+  float: right;
+}
+
+.photo {
+  padding: 30px;
+  background-color:#b2c0d8;
+}
+
+.photo h2 {
+  color: #ffffff;
+  border-color: #ffcc11;
+  font-size: 40px;
+}
+
+.photo h3 {
+  color: #738a94;
+}
+
+.photo p {
+  color: #ffffff;
+  clear: left;
+  font-size: 30px;
+}
+
+.big {
+  background-color: #ffffff;
+  width: 500px;
+  padding: 15px;
+  margin: 20px;
+  box-shadow: 10px 10px 20px #738a94;
+  float: left;
+  transform: rotate(-5deg);
+}
+
+.small {
+  background-color: #ffffff;
+  width: 240px;
+  padding: 15px;
+  margin: 20px;
+  box-shadow: 10px 10px 20px #738a94;
+}
+
+.box {
+  float: left;
+}
+
+.price {
+  padding: 30px;
+  background-color: #b2c0d8;
+}
+
+.price h2 {
+  color: #ffffff;
+  border-color: #ffffff;
+  font-family: "DotGothic16";
+}
+
+.price table {
+  background-color: #ffffff;
+  border-collapse: collapse;
+  width: 100%;
+  border-radius: 10px;
+}
+
+.price td {
+  border: 1px solid #000000;
+  padding: 10px;
+  font-family: "DotGothic16";
+}
+
+.price th {
+  border: 1px solid #000000;
+  padding: 10px;
+  background-color: #738a94;
+  text-align: left;
+  font-family: "DotGothic16";
+  color: #ffffff;
+}
+
+.season th {
+  background-color: #aedfe4
+}
+
+.pasuta {
+  background-color: #b2c0d8;
+  color: #ffffff;
+  font-family: "DotGothic16";
+  padding: 40px;
+}
+
+.saitou {
+  font-size: 40px;
+  border-left-style: solid;
+  border-left-width: 10px;
+  padding-left: 15px;
+  margin-bottom: 10px;
+}
+
+.pasuta h3 {
+  font-size: 30px;
+  padding: 30px;
+}
+
+.pasuta img {
+  float: right;
+}
+
+.cafe {
+  color: #ffffff;
+  font-family: "DotGothic16";
+  padding: 40px;
+}
+
+.tosuto {
+  font-size: 40px;
+  border-left-style: solid;
+  border-left-width: 10px;
+  padding-left: 15px;
+  margin-bottom: 10px;
+}
+
+.cafe h3 {
+  font-size: 30px;
+  padding: 30px;
+}
+
+.cafe img {
+  float: right;
+}
+
+.itigo {
+  color: #ffffff;
+  font-family: "DotGothic16";
+  padding: 40px;
+}
+
+.ame {
+  font-size: 40px;
+  border-left-style: solid;
+  border-left-width: 10px;
+  padding-left: 15px;
+  margin-bottom: 10px;
+}
+
+.itigo h3 {
+  font-size: 30px;
+  padding: 30px;
+}
+
+.itigo img {
+  float: right;
+}
+
+.Report {
+  color: #ffffff;
+  font-family: "DotGothic16";
+  padding: 40px;
+}
+
+.Report h3 {
+  font-size: 30px;
+  padding: 30px;
+  border-left-style: solid;
+  border-left-width: 10px;
+  padding-left: 15px;
+  margin-bottom: 50px;
+　border-width: 20px;
+  border-radius: 6px; 
+}
+
+
+.Report h2 {
+  font-size: 40px;
+  padding: 30px;
+}
+
+/* 外側の枠線の隙間をなくすためのリセット */
+.input-container {
+  width: 100%;
+  padding: 10px 20px; /* 左右に少しだけ隙間を置くと綺麗です */
+  box-sizing: border-box;
+}
+
+.custom-input {
+  /* 1. 横幅を最大に伸ばす */
+  width: 100% !important;
+  display: block !important;
+  
+  /* 2. 文字を大きくする */
+  font-size: 24px !important; /* デフォルトよりかなり大きめ */
+  
+  /* 3. 長方形の見た目を整える */
+  padding: 15px !important;    /* 縦の厚みを作って立派な長方形に */
+  border: 2px solid #333 !important; /* 枠線をハッキリさせる */
+  border-radius: 0 !important; /* 丸みを消して「カチッとした長方形」に */
+  
+  /* 4. 他の設定が邪魔しないようにする */
+  box-sizing: border-box !important;
+  margin: 0 !important;
+  outline: none; /* クリックした時の変な枠を消す */
+}

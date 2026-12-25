@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>時雨市公式ホームページ☆</title>
+      <link rel="icon" href="../img/ai.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="SHIGURE.css">
+    <link rel="stylesheet" href="sigure.css">
+</head>
+<body>
+
+        <header>
+  <div class="header-container">
+      <img src="../img/ai.png" style="width: 50px; height: auto;">
+    <h1 class="logo">時雨市公式ホームページ☆</h1>
+    <nav>
+      <ul>
+    <li><a href="SHIGURE.html">ホーム</a></li>
+    <li><a href="news.html">お知らせ</a></li>
+    <li><a href="living.html">くらしのガイド</a></li>
+    <li><a href="kankou.html">観光情報</a></li>
+    <li><a href="about.html">時雨市って？</a></li>
+ <!-- 1. リンクタグ -->
+<li><a id="randomTextLink" href="dokodemonai.html">　　　　　</a></li>
+
+<!-- 2. scriptはタグの「後」に置くのが確実！ -->
+<script>
+(function() {
+    // 表示したいテキストを増やすとランダムになります
+    const messages = [
+        "ここだよ　",
+        "　　　　　",
+        "　　　　　",
+        "　　　　　",
+        "　　　　　",
+        "　　　　　",
+        "　　　　　",
+        "　　　　　",
+        "　　　　　",
+        "　　　　　",
+        "　　　　　",
+        "　　　　　",
+        "　　　　　",
+    ];
+
+    const randomMsg = messages[Math.floor(Math.random() * messages.length)];
+
+    // IDが読み込めているか確認してから書き換える
+    const targetLink = document.getElementById("randomTextLink");
+    if(targetLink) {
+        targetLink.innerHTML = randomMsg;
+    }
+})();
+</script>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main>
+ <div class="sukima">
+<h2>利用規約</h2>
+<div class="list">
+<li><h2>第1条（規約の適用）：</h2><p> 本市への立ち入り、またはサイトの閲覧を開始した時点で、利用者は「人間であること」を放棄したものとみなします。</p></li>
+<li><h2>第2条（自己責任）：</h2><p> この市の特産品でなにか傷害が残っても本市は一切の責任を負いません。本市にあるのは「自由」のみであり、「保護」はありません。</p></li>
+<li><h2>第3条（禁止事項）：</h2><p>市内への「六法全書」の持ち込み、および「正気」の保持。発見次第、没収のうえ直ちに処分させていただきます。</p></li>
+<li><h2>第4条（契約の終了）：</h2><p>本規約は、利用者がこの世から完全に消失するか、市長の一部になるまで有効に継続するものとします。</p></li>
+</div> 
+ </div>
+    </main>
+<footer class="site-footer">
+  <div class="footer-content">
+    <ul class="footer-links">
+      <li><a href="privacy.html">プライバシーポリシー</a></li>
+      <li><a href="terms.html">利用規約</a></li>
+      <li><a href="contact.html">お問い合わせ</a></li>
+    </ul>
+    <p class="copyright">&copy; 2026 時雨市公式ホームページ</p>
+  </div>
+    
+</footer>
+
+</body>
+</html>

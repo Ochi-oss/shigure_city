@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>時雨専門店 高瀬屋</title>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <style>
+        body{
+            font-family: 'DotGothi16', sans=serif;
+            }
+        :root { --sumi: #333231; --kin: #d4af37; --shu: #ab3b3a; --kinari: #f8f4e6; }
+        body { background-color: var(--kinari); color: var(--sumi); font-family: 'DotGothic16', sans-serif; margin: 0; }
+        header { text-align: center; padding: 30px; border-bottom: 5px double var(--kin); background: white; cursor: pointer; }
+        .container { max-width: 900px; margin: 40px auto; padding: 0 20px; }
+        .product-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 30px; }
+        .product-card { background: white; border: 1px solid var(--kin); padding: 20px; text-align: center; cursor: pointer; }
+        .price { color: var(--shu); font-weight: bold; }
+        #detail-view { display: none; background: white; border: 2px solid var(--kin); padding: 40px; }
+        .detail-layout { display: flex; gap: 40px; }
+        .detail-img { width: 300px; height: 300px; background: #eee; flex-shrink: 0; object-fit: cover; }
+        .order-btn { background: var(--shu); color: white; border: none; padding: 15px; width: 100%; cursor: pointer; font-family: 'DotGothic16', sans-serif; }
+        .back-btn { background: none; border: 1px solid var(--sumi); padding: 5px 15px; cursor: pointer; margin-bottom: 20px; font-family: 'DotGothic16', sans-serif; }
+    </style>
+</head>
+<body>
+
+<header onclick="showList()">
+    <h1>時雨専門店 高瀬屋</h1>
+    <p>〜この世ならざる品々を、お手元に〜<br>【追記】エラーが起こりやすくなってますが粘れは送信できます。<br>ご迷惑をおかけし誠に申し訳ございません</p>
+</header>
+
+<div class="container">
+    <div id="list-view">
+        <div id="product-grid" class="product-grid"></div>
+    </div>
+    <div id="detail-view">
+        <button class="back-btn" onclick="showList()">← 戻る</button>
+        <div id="detail-content" class="detail-layout"></div>
+    </div>
+</div>
+
+<script>
+    const products = [
+        // ↓ データの最後にカンマ「,」を追加しました
+        { id: 0, name: "星砂糖 1kg", price: "300円", color: "#a2d7dd", desc: "7月の天の川から取った星型の甘い砂糖です", img: "../img/satou.png" },
+        { id: 1, name: "言の葉 5パック", price: "750円", color: "#2b2b2b", desc: "言葉からできる茶葉です。味は言葉のニュアンスによります",img: "../img/koto.png" },
+        { id: 2, name: "雀の涙", price: "200円", color: "#4b4e53", desc: "雀からとれたとても微量な調味料です",img: "../img/suzume.png"},
+        { id: 3, name: "さいとうパスタ", price: "300円", color: "#eebbcb", desc: "斉藤君のパスタです。これは隠語です",img: "../img/saito.png" },
+        { id: 4, name: "音の鍵盤 300g", price: "380円", color: "#eebbcb", desc: "サクサクしているのでそのまま食べられます。",img: "../img/pan.png" }
+    ];
+
+    const listView = document.getElementById('list-view');
+    const detailView = document.getElementById('detail-view');
+    const grid = document.getElementById('product-grid');
+    const detailContent = document.getElementById('detail-content');
+
+    function showList() {
+        listView.style.display = 'block';
+        detailView.style.display = 'none';
+    }
+
+    // 一覧画面の描画
+    products.forEach(item => {
+        grid.innerHTML += `
+            <div class="product-card" onclick="showDetail(${item.id})">
+                ${item.img ? `<img src="${item.img}" style="width:100%; height:150px; object-fit:cover; margin-bottom:10px;">` : `<div style="background:${item.color}; height:150px; margin-bottom:10px;"></div>`}
+                <h3>${item.name}</h3>
+                <p class="price">${item.price}</p>
+            </div>
+        `;
+    });
+
+    // 詳細画面の描画
+    function showDetail(id) {
+        const item = products.find(p => p.id === id);
+        listView.style.display = 'none';
+        detailView.style.display = 'block';
+        
+        detailContent.innerHTML = `
+            ${item.img ? `<img src="${item.img}" class="detail-img">` : `<div class="detail-img" style="background:${item.color}"></div>`}
+            <div>
+                <h2>${item.name}</h2>
+                <p class="price">${item.price}</p>
+                <p>${item.desc}</p>
+                <button class="order-btn" onclick="showRandomError()">購入を申し込む</button>
+            </div>
+        `;
+    }
+
+  function showRandomError() {
+    const errors = [
+        "注文が完了しました。お買い上げありりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりりり",
+        "エラーが発生しました。もう一度お試しください", 
+        "エラーが発生しました。もう一度お試しください", 
+        "エラーが発生しました。もう一度お試しください",
+        "エラーが発生しました。もう一度お試しください", 
+        "エラーが発生しました。もう一度お試しください",
+　　　　"エラーが発生しました。もう一度お試しください", 
+        "エラーが発生しました。もう一度お試しください",
+        "エラーが発生しました。もう一度お試しください", 
+        "エラーが発生しました。もう一度お試しください",
+        "エラーが発生しました。もう一度お試しください", 
+        "エラーが発生しました。もう一度お試しください",
+　　　　"エラーが発生しました。もう一度お試しください", 
+        "エラーが発生しました。もう一度お試しください","エラーが発生しました。もう一度お試しください", 
+        "エラーが発生しました。もう一度お試しください",
+        "エラーが発生しました。もう一度お試しください", 
+        "エラーが発生しました。もう一度お試しください",
+　　　　"エラーが発生しました。もう一度お試しください", 
+        "エラーが発生しました。もう一度お試しください","エラーが発生しました。もう一度お試しください", 
+        "エラーが発生しました。もう一度お試しください",
+        "エラーが発生しました。もう一度お試しください", 
+        "エラーが発生しました。もう一度お試しください",
+　　　　"エラーが発生しました。もう一度お試しください", 
+        "エラーが発生しました。もう一度お試しください","エラーが発生しました。もう一度お試しください", 
+        "エラーが発生しました。もう一度お試しください",
+        "エラーが発生しました。もう一度お試しください", 
+        "エラーが発生しました。もう一度お試しください",
+　　　　"エラーが発生しました。もう一度お試しください", 
+        "エラーが発生しました。もう一度お試しください","エラーが発生しました。もう一度お試しください", 
+        "エラーが発生しました。もう一度お試しください",
+        "エラーが発生しました。もう一度お試しください", 
+        "エラーが発生しました。もう一度お試しください",
+　　　　"エラーが発生しました。もう一度お試しください", 
+        "エラーが発生しました。もう一度お試しください","エラーが発生しました。もう一度お試しください", 
+        "エラーが発生しました。もう一度お試しください",
+        "エラーが発生しました。もう一度お試しください", 
+        "エラーが発生しました。もう一度お試しください",
+　　　　"エラーが発生しました。もう一度お試しください", 
+        "エラーが発生しました。もう一度お試しください","エラーが発生しました。もう一度お試しください", 
+        "エラーが発生しました。もう一度お試しください",
+        "エラーが発生しました。もう一度お試しください", 
+        "エラーが発生しました。もう一度お試しください",
+　　　　"エラーが発生しました。もう一度お試しください", 
+        "エラーが発生しました。もう一度お試しください",
+    ];
+    
+    // ランダムに選ぶ
+    const randomIndex = Math.floor(Math.random() * errors.length);
+    const selectedMsg = errors[randomIndex];
+    
+    alert(selectedMsg);
+
+    // もし0番目（システム整合性〜）が選ばれたら、別のサイトへ
+    if (randomIndex === 0) {
+        window.location.href = "dokodemonai.html"; // 
+    }
+}
+
+</script>
+</body>
+</html>

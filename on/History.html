@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>時雨市公式ホームページ：歴史</title>
+      <link rel="icon" href="../img/ai.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="SHIGURE.css">
+        <link rel="stylesheet" href="sigure.css">
+</head>
+<body>
+
+          <header>
+     <div class="header-container">
+      <img src="../img/ai.png" style="width: 50px; height: auto;">
+    <h1 class="logo">時雨市公式ホームページ</h1>
+    <nav>
+      <ul>
+    <li><a href="SHIGURE.html">ホーム</a></li>
+    <li><a href="news.html">お知らせ</a></li>
+    <li><a href="living.html">くらしのガイド</a></li>
+    <li><a href="kankou.html">観光情報</a></li>
+    <li><a href="about.html">時雨市って？</a></li>
+<!-- 1. リンクタグ -->
+<li><a id="randomTextLink" href="dokodemonai.html">　　　　　</a></li>
+
+<!-- 2. scriptはタグの「後」に置くのが確実！ -->
+<script>
+(function() {
+    // 表示したいテキストを増やすとランダムになります
+    const messages = [
+        "ここだよ　",
+        "　　　　　",
+        "　　　　　",
+        "　　　　　",
+        "　　　　　",
+        "　　　　　",
+        "　　　　　",
+        "　　　　　",
+        "　　　　　",
+        "　　　　　",
+        "　　　　　",
+        "　　　　　",
+        "　　　　　",
+    ];
+
+    const randomMsg = messages[Math.floor(Math.random() * messages.length)];
+
+    // IDが読み込めているか確認してから書き換える
+    const targetLink = document.getElementById("randomTextLink");
+    if(targetLink) {
+        targetLink.innerHTML = randomMsg;
+    }
+})();
+</script>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+    
+ <div class="sukima">
+
+ <h2>時雨市の歴史</h2>
+<p>時雨市の歴史は 129348年 から始まりました。<br>
+市長の ウンウンエンニュウ氏 がこの地に原子力発電所を築いたことがきっかけです。ちなみにこの原子力発電所だけで街の中のすべての電力を賄っています！<br>
+時雨市の町を発展させるために様々な住民を呼び込み、引っ越しする際のルートをどんどん確保していきました。</p> 
+
+<h2>創世記：</h2>
+<p>ある次元に、正体不明の存在「ウンウンエンニュウ氏」が降り立つ。彼は既存の国家概念を否定し、あらゆる法と物理から切り離された絶対自治領域を宣言しました。</p>
+<h2>エネルギーの夜明け</h2>
+<p>街の中央に、世界のどの規格にも当てはまらない「超臨界原子炉」を建設。この莫大な電力が、時空市の物理法則を歪め続け、現在の「なんでもあり」な環境を維持しています。</p>
+<h2>現在</h2>
+<p>市長の指導のもと、「自由」を履き違えたような独自の文化が発展。「因果律の乱れ」が日常茶飯事となり、お知らせにあるような「肉体の現在地確認」が必要な異常事態すら、住民にとっては単なる日常の一コマとなっています。</p> 
+ </div>
+ 
+ 
+ </main>   
+<footer class="site-footer">
+  <div class="footer-content">
+    <ul class="footer-links">
+      <li><a href="privacy.html">プライバシーポリシー</a></li>
+      <li><a href="terms.html">利用規約</a></li>
+      <li><a href="contact.html">お問い合わせ</a></li>
+    </ul>
+      <p style="color: #000000; font-size: 10px;">このWebサイトは主がお遊びで作ったフィクションであり、実在の人物、団体とは一切関係ありません。</p>
+    <p class="copyright">&copy; 2026 さいとー/時雨市公式ホームページ</p>
+  </div>
+    
+</footer>
+</body>
+</html>

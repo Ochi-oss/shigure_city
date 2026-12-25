@@ -1,0 +1,19 @@
+/* 1. body全体をFlexboxにする */
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* 画面全体の高さを確保 */
+    margin: 0;
+}
+
+/* 2. メインコンテンツ（画像やキャッチコピーのエリア）を広げる */
+main { 
+    flex: 1; /* これでフッター以外の余ったスペースを全部埋める */
+}
+
+/* 3. フッター自体の設定（任意） */
+footer {
+    width: 100%;
+    text-align: center;
+    padding: 20px 0;
+}
